@@ -2,4 +2,4 @@
 
 Welcome to the Knowledge-base wiki!
 
-[[Test page|Test page]]
+[[Internal link|Test page]]
